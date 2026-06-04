@@ -7,7 +7,7 @@ My mathematical notes are [here](logistic_regression.pdf). I drew on Grosse's le
 # Findings 
 Gradient descent with early stopping takes roughly 15,000 epochs to converge across five seeds. Adam with early stopping converges on average within thirty epochs. 
 
-My best logistic regression models achieves accuracies of roughly 0.98 across seeds. This slightly exceeds published [benchmarks](https://archive.ics.uci.edu/dataset/15/breast+cancer+wisconsin+original), where various models such as logistic regression, random forests, or neural networks achieve accuracies between 0.960 and 0.965 for accuracy.
+My best logistic regression models achieves accuracies of roughly 0.98 across seeds. This slightly exceeds published [benchmarks](https://archive.ics.uci.edu/dataset/15/breast+cancer+wisconsin+original), where various models such as logistic regression, random forests, or neural networks achieve accuracies between 0.960 and 0.965.
 
 ![accuracy](charts/fig3meanaccuracy.png)
 
